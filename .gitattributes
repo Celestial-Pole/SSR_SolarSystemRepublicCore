@@ -1,0 +1,2 @@
+# RimUnityRuntime 受 runtime.json 逐文件 SHA-256 校验，禁止换行转换
+1.7/RimUnityRuntime/** -text
