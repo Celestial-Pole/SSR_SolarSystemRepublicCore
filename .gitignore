@@ -16,3 +16,7 @@
 BuildAssetBundles.sh
 UpdateDLL.bat
 UpdateDLLRaw.bat
+
+# 1.7 资产打包产物
+[Aa]ssets.zip
+[Aa]ssets.zip.*
