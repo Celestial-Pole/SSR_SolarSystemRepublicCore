@@ -187,6 +187,11 @@
 			<li Class="FS_SSR.Research.DefExt_RPE_ResearchSpdBonus">
 				<bonus>1</bonus>
 			</li>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li>PassiveCooler</li><!-- 蒸发制冷器 -->
+				</unlockResearchs>
+			</li>
 		</modExtensions>
 	</ResearchProjectDef>
 
@@ -208,6 +213,9 @@
 				<unlockResearchs>
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_Material</li><!-- 失能机关 先进材料学 -->
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_Plasfiber</li><!-- 失能机关 人工纤维 -->
+					<li MayRequire="aoba.fortress.industrial">FT_Chemistry</li><!-- 防御工事 - 工业 化学 -->
+					<li MayRequire="aoba.fortress.industrial">FT_Concrete</li><!-- 防御工事 - 工业 混凝土 -->
+					<li MayRequire="runnelatki.rabbieracemod">Moonthread</li><!-- 月兔族本体 月球织物 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -231,6 +239,8 @@
 				<unlockResearchs>
 					<li>MicroelectronicsBasics</li><!-- 微电子基础 -->
 					<li>MultiAnalyzer</li><!-- 多元分析仪 -->
+					<li MayRequire="aoba.fortress.industrial">FT_ENIAC</li><!-- 防御工事 - 工业 真空管电脑 -->
+					<li MayRequire="aoba.fortress.industrial.citadel">FTC_Decoy</li><!-- 防御工事 工业 - 城塞 磁碟片:战略欺诈 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -257,6 +267,7 @@
 					<li>Stonecutting</li><!-- 岩石切割 -->
 					<li>Smithing</li><!-- 锻造 -->
 					<li>PlateArmor</li><!-- 板甲 -->
+					<li>LongBlades</li><!-- 长剑 -->
 					<li>DrugProduction</li><!-- 成瘾品生产 -->
 					<li>Machining</li><!-- 机械加工 -->
 					<li>BiofuelRefining</li><!-- 精炼技术 -->
@@ -265,11 +276,22 @@
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_Autofacturer</li><!-- 失能机关 量产制程 -->
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_MechBasis</li><!-- 失能机关 机甲齿轮 -->
 					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_VacuumMaterial</li><!-- 失能机关短征 真空处理 -->
+					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_Carbohydrate</li><!-- 失能机关短征 碳合成 -->
 					<li MayRequire="Aoba.DeadManSwitch.Expedition">DMSE_Microgravity</li><!-- 失能机关短征 微重力生产 -->
+					<li MayRequire="aoba.fortress.industrial">FT_Lathe</li><!-- 防御工事 - 工业 车床 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_Research_Carpentry</li><!-- 鼠族本体 鼠族木工 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_Research_Smithing</li><!-- 鼠族本体 鼠族锻造 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_Research_Metallurgy</li><!-- 鼠族本体 鼠族冶金 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_Research_RatkinEngineering</li><!-- 鼠族本体 鼠族机械加工 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OA_RK_Cloth_Processing</li><!-- 金鸢尾兰鼠族 金鸢尾兰缝纫设施 -->
+					<li MayRequire="ancot.kiirorace">Kiiro_Smithing</li><!-- 绮罗本体 绮罗锻造 -->
+					<li MayRequire="ancot.kiirorace">Kiiro_Process</li><!-- 绮罗本体 绮罗加工秘法 -->
+					<li MayRequire="ancot.kiirorace">Kiiro_Machining</li><!-- 绮罗本体 绮罗机械加工 -->
+					<li MayRequire="ancot.kiirorace">Kiiro_NepetalactoneExtract</li><!-- 绮罗本体 荆芥内酯提取 -->
+					<li MayRequire="melondove.wolfeinrace">Wolfein_Industrial_production</li><!-- 沃芬本体 沃芬族工业生产技术 -->
+					<li MayRequire="runnelatki.rabbieracemod">Lunarmachining</li><!-- 月兔族本体 月球加工技术 -->
+					<li MayRequire="roo.antyracemod">AntyMachining</li><!-- 蚁族本体 蚁族加工技术 -->
+					<li MayRequire="zuoyao.ravenrace">RavenResearch_BasicIndustry</li><!-- 渡鸦本体 渡鸦基础工业 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -438,6 +460,13 @@
 		<baseCost>4000</baseCost>
 		<researchViewX>5</researchViewX>
 		<researchViewY>0</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OA_RK_Electrical_System</li><!-- 金鸢尾兰鼠族 金鸢尾兰电力系统 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectIndustrial">
@@ -793,6 +822,10 @@
 					<li MayRequire="Ludeon.RimWorld.Biotech">FertilityProcedures</li><!-- 生育规范 -->
 					<li>MedicineProduction</li><!-- 医药生产 -->
 					<li>HospitalBed</li><!-- 医疗床 -->
+					<li MayRequire="ancot.kiirorace">Kiiro_MixedMedicineHerbal</li><!-- 绮罗本体 荆芥药用开发 -->
+					<li MayRequire="melondove.wolfeinrace">Wolfein_Medicine</li><!-- 沃芬本体 沃芬族基础医学 -->
+					<li MayRequire="melondove.wolfeinrace">Wolfein_EclipseTrigger</li><!-- 沃芬本体 沃芬族进阶医学 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OA_RK_Oberonia_Aurea_Research_C</li><!-- 金鸢尾兰鼠族 金鸢尾兰花清素提炼 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -889,6 +922,8 @@
 			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
 				<unlockResearchs>
 					<li MayRequire="Ancot.MiliraRace">Milira_FieldTheory</li><!-- 米莉拉本体 场理论 -->
+					<li MayRequire="ariandel.miliraimperium">MI_ResearchProjectDef_STT</li><!-- 米莉拉派系扩展：米莉拉帝国 时空理论 -->
+					<li MayRequire="ariandel.miliraimperium">MI_ResearchProjectDef_QFM</li><!-- 米莉拉派系扩展：米莉拉帝国 量子场操控 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
@@ -908,6 +943,15 @@
 		<baseCost>5000</baseCost>
 		<researchViewX>8</researchViewX>
 		<researchViewY>1</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="runnelatki.rabbieracemod">RBMoonsilk</li><!-- 月兔族本体 纳米纤维 -->
+					<li MayRequire="secretarynexus.secretarynexusracemod">SEC_Research_Alfau_Metallurgy</li><!-- 书姬网络 苜蓿冶金学 -->
+					<li MayRequire="ariandel.miliraimperium">Milira_Imperium_MatterWeaving</li><!-- 米莉拉派系扩展：米莉拉帝国 物质编织 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectSpacer">
@@ -924,6 +968,13 @@
 		<baseCost>5000</baseCost>
 		<researchViewX>8</researchViewX>
 		<researchViewY>1.5</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="ariandel.miliraimperium">MI_ResearchProjectDef_PAPD</li><!-- 米莉拉派系扩展：米莉拉帝国 预测算法 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectSpacer">
@@ -940,12 +991,20 @@
 		<baseCost>5000</baseCost>
 		<researchViewX>8</researchViewX>
 		<researchViewY>2</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="runnelatki.rabbieracemod">NanoBreeder</li><!-- 月兔族本体 纳米机械工业 -->
+					<li MayRequire="secretarynexus.secretarynexusracemod">SEC_Research_Alfau_Industry</li><!-- 书姬网络 苜蓿工业 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectSpacer">
 		<defName>SSR_Research_Medium-levelPowerTechnology</defName>
 		<label>中级电力技术</label>
-		<description>实用化的无线远程输电技术。</description>
+		<description>更先进规范的电力系统设计制造与实用化的无线远程输电技术。</description>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
 		<requiredResearchFacilities>
 			<li>SSR_Building_DataTerminal</li>
@@ -990,6 +1049,14 @@
 		<baseCost>4000</baseCost>
 		<researchViewX>11</researchViewX>
 		<researchViewY>0</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OA_RK_Electrical_System_B</li><!-- 金鸢尾兰鼠族 改进型反应堆 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OA_RK_Electrical_System_C</li><!-- 金鸢尾兰鼠族 反应堆精密加工 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectSpacer">
@@ -1489,6 +1556,13 @@
 		<baseCost>23000</baseCost>
 		<researchViewX>15</researchViewX>
 		<researchViewY>0</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="sleepycot.wingsofdemocracy">PLAMilira_Weapon_Class_D</li><!-- 米莉拉：民主之翼 场撕裂理论 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
@@ -1505,6 +1579,17 @@
 		<baseCost>20000</baseCost>
 		<researchViewX>16</researchViewX>
 		<researchViewY>0</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="Ancot.MiliraRace">Milira_FieldTrap</li><!-- 米莉拉本体 力场陷阱 -->
+					<li MayRequire="Ancot.MiliraRace">Milira_ForceFieldAerocraft</li><!-- 米莉拉本体 力场飞行器 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OARK_Odyssey_GravityApplication</li><!-- 金鸢尾兰鼠族 金鸢尾兰引力运用 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OARK_Odyssey_GravTrap</li><!-- 金鸢尾兰鼠族 引力陷阱 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OARK_Odyssey_GravFieldCore</li><!-- 金鸢尾兰鼠族 力场核心 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
@@ -1521,6 +1606,13 @@
 		<baseCost>13000</baseCost>
 		<researchViewX>17</researchViewX>
 		<researchViewY>0</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="ariandel.miliraimperium">Milira_Imperium_DarkMatterConstraint</li><!-- 米莉拉派系扩展：米莉拉帝国 暗物质约束 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
@@ -1537,6 +1629,14 @@
 		<baseCost>20000</baseCost>
 		<researchViewX>18</researchViewX>
 		<researchViewY>0</researchViewY>
+		<modExtensions>
+			<li Class="FS_SSR.Research.Ext_PRE_UnlockResearchs">
+				<unlockResearchs>
+					<li MayRequire="ariandel.miliraimperium">MI_ResearchProjectDef_AMP</li><!-- 米莉拉派系扩展：米莉拉帝国 反物质能源 -->
+					<li MayRequire="ariandel.miliraimperium">Milira_Imperium_DarkMatterReactor</li><!-- 米莉拉派系扩展：米莉拉帝国 暗物质能源 -->
+				</unlockResearchs>
+			</li>
+		</modExtensions>
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="SSR_ResearchProjectUltra">
