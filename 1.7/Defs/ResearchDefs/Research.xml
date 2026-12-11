@@ -1584,9 +1584,9 @@
 				<unlockResearchs>
 					<li MayRequire="Ancot.MiliraRace">Milira_FieldTrap</li><!-- 米莉拉本体 力场陷阱 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_ForceFieldAerocraft</li><!-- 米莉拉本体 力场飞行器 -->
-					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OARK_Odyssey_GravityApplication</li><!-- 金鸢尾兰鼠族 金鸢尾兰引力运用 -->
-					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OARK_Odyssey_GravTrap</li><!-- 金鸢尾兰鼠族 引力陷阱 -->
-					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OARK_Odyssey_GravFieldCore</li><!-- 金鸢尾兰鼠族 力场核心 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea,ludeon.rimworld.odyssey">OARK_Odyssey_GravityApplication</li><!-- 金鸢尾兰鼠族 金鸢尾兰引力运用 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea,ludeon.rimworld.odyssey">OARK_Odyssey_GravTrap</li><!-- 金鸢尾兰鼠族 引力陷阱 -->
+					<li MayRequire="oark.ratkinfaction.oberoniaaurea,ludeon.rimworld.odyssey">OARK_Odyssey_GravFieldCore</li><!-- 金鸢尾兰鼠族 力场核心 -->
 				</unlockResearchs>
 			</li>
 		</modExtensions>
