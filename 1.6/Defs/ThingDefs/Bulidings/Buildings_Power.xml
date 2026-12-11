@@ -198,7 +198,7 @@
 		<statBases>
 			<MaxHitPoints>300</MaxHitPoints>
 			<WorkToBuild>800</WorkToBuild>
-			<Mass>20</Mass>
+			<Mass>5</Mass>
 			<WorkTableWorkSpeedFactor>0.5</WorkTableWorkSpeedFactor>
 		</statBases>
 		<scatterableOnMapGen>false</scatterableOnMapGen>
@@ -274,7 +274,7 @@
 		<statBases>
 			<MaxHitPoints>750</MaxHitPoints>
 			<WorkToBuild>800</WorkToBuild>
-			<Mass>20</Mass>
+			<Mass>10</Mass>
 			<WorkTableWorkSpeedFactor>0.5</WorkTableWorkSpeedFactor>
 		</statBases>
 		<scatterableOnMapGen>false</scatterableOnMapGen>
@@ -453,7 +453,7 @@
 		<statBases>
 			<MaxHitPoints>500</MaxHitPoints>
 			<WorkToBuild>800</WorkToBuild>
-			<Mass>20</Mass>
+			<Mass>5</Mass>
 			<WorkTableWorkSpeedFactor>0.5</WorkTableWorkSpeedFactor>
 		</statBases>
 		<scatterableOnMapGen>false</scatterableOnMapGen>
@@ -529,7 +529,7 @@
 		<statBases>
 			<MaxHitPoints>1200</MaxHitPoints>
 			<WorkToBuild>800</WorkToBuild>
-			<Mass>20</Mass>
+			<Mass>10</Mass>
 			<WorkTableWorkSpeedFactor>0.5</WorkTableWorkSpeedFactor>
 		</statBases>
 		<scatterableOnMapGen>false</scatterableOnMapGen>
@@ -719,7 +719,7 @@
 			<WorkToBuild>20000</WorkToBuild>
 			<Flammability>0</Flammability>
 			<Beauty>10</Beauty>
-			<Mass>20</Mass>
+			<Mass>5</Mass>
 		</statBases>
 		<canOverlapZones>false</canOverlapZones>
 		<size>(1,1)</size>
@@ -978,6 +978,9 @@
 			<li>SSR_Research_BasicPowerTechnology</li>
 		</researchPrerequisites>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<placeWorkers>
+			<li>FS_SSR.PW_VerticalDrillingRig</li>
+		</placeWorkers>
 	</ThingDef>
 
 	<ThingDef ParentName="SSR_BuildingBase_Power">
@@ -1758,6 +1761,9 @@
 			<li>SSR_Research_AntimatterApplicationsTechnology</li>
 		</researchPrerequisites>
 		<constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+		<placeWorkers>
+			<li>FS_SSR.PW_VerticalDrillingRig</li>
+		</placeWorkers>
 	</ThingDef>
 
 	<ThingDef ParentName="SSR_BuildingBase_Power">
@@ -1842,7 +1848,6 @@
 		</comps>
 		<placeWorkers>
 			<li>FS_SSR.Generic.PW_MapUniqueBuilding</li>
-			<li>PlaceWorker_InvalidOverSubstructure</li>
 		</placeWorkers>
 		<researchPrerequisites>
 			<li>SSR_Research_Medium-levelPowerTechnology</li>
@@ -1881,10 +1886,15 @@
 		<canOverlapZones>false</canOverlapZones>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 		<uiOrder>40</uiOrder>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsPower</li>
+		</thingCategories>
 		<statBases>
 			<MaxHitPoints>600</MaxHitPoints>
 			<WorkToBuild>12000</WorkToBuild>
 			<Flammability>0</Flammability>
+			<Mass>3</Mass>
 		</statBases>
 		<costList>
 			<SSR_Item_FermiMaterial>700</SSR_Item_FermiMaterial>

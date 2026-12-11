@@ -209,6 +209,85 @@
 		</comps>
 	</ThingDef>
 
+	<ThingDef Name="SSR_MechanicalArmBase" ParentName="SSR_BuildingBase_Production">
+		<defName>SSR_Building_MechanicalArm</defName>
+		<label>机械臂</label>
+		<description>一台精密机械臂。自动拿取可达材料，为炮塔和自动工作台补料，执行普通工作台订单，搬开施工位置的物品，并建造、维修或拆除已标记的附近建筑。墙体、关闭的门和关节极限会限制实际工作范围。</description>
+		<thingClass>SSR.Automation.Building_MechanicalArm</thingClass>
+		<tickerType>Normal</tickerType>
+		<drawerType>RealtimeOnly</drawerType>
+		<graphicData>
+			<texPath>Things/Building/Production/MechanicalArm/MechanicalArm</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+			<shaderType>Cutout</shaderType>
+		</graphicData>
+		<uiIconPath>Things/Building/Production/MechanicalArm/MechanicalArm_Isometric</uiIconPath>
+		<uiIconScale>1</uiIconScale>
+		<useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+		<size>(1,1)</size>
+		<rotatable>false</rotatable>
+		<hasInteractionCell>false</hasInteractionCell>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.4</fillPercent>
+		<castEdgeShadows>false</castEdgeShadows>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>4000</WorkToBuild>
+			<Flammability>0</Flammability>
+			<Mass>30</Mass>
+		</statBases>
+		<costList>
+			<SSR_Item_SpecialSteel>40</SSR_Item_SpecialSteel>
+			<ComponentIndustrial>6</ComponentIndustrial>
+		</costList>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<building>
+			<isEdifice>true</isEdifice>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Production/MechanicalArm/MechanicalArm_Blueprint</texPath>
+				<graphicClass>Graphic_Single</graphicClass>
+				<shaderType>EdgeDetect</shaderType>
+				<drawSize>(2.280328,2.280328)</drawSize>
+				<drawOffset>(-0.032324,0,0.684177)</drawOffset>
+			</blueprintGraphicData>
+		</building>
+		<comps>
+			<li Class="SSR.Automation.CompProperties_MechanicalArm">
+				<workRadius>2.5</workRadius>
+				<armCount>1</armCount>
+				<skillLevel>20</skillLevel>
+				<skills />
+				<reloadTurret>
+					<enabled>true</enabled>
+					<showButton>true</showButton>
+					<maxConcurrent>1</maxConcurrent>
+				</reloadTurret>
+				<supplyWorkbench>
+					<enabled>true</enabled>
+					<showButton>true</showButton>
+					<maxConcurrent>1</maxConcurrent>
+				</supplyWorkbench>
+				<craft>
+					<enabled>true</enabled>
+					<showButton>true</showButton>
+					<maxConcurrent>1</maxConcurrent>
+				</craft>
+				<construct>
+					<enabled>true</enabled>
+					<showButton>true</showButton>
+					<maxConcurrent>1</maxConcurrent>
+				</construct>
+				<repair>
+					<enabled>true</enabled>
+					<showButton>true</showButton>
+					<maxConcurrent>1</maxConcurrent>
+				</repair>
+			</li>
+		</comps>
+	</ThingDef>
+
 	<ThingDef ParentName="SSR_BuildingBase_AutoBenchUpgradable">
 		<defName>SSR_Building_MaterialSynthesizer</defName>
 		<label>材料合成机</label>
@@ -493,6 +572,14 @@
 		<modExtensions>
 			<li Class="FS_SSR.DefExt_NoRecipeSort" />
 			<li Class="FS_SSR.Power.Ext_CountAsConnectToPower" />
+			<!--排他性兼容其他模组工作台配方-->
+			<li Class="FS_SSR.Ext_AutoWorkbenchRecipes">
+				<sourceWorktables>
+					<!--<li MayRequire="example.author.mod">ExampleMod_WorkbenchDefName</li>-->
+					<!--<li MayRequire="Aoba.DeadManSwitch.Core">DMS_TableAmmoPrinter</li>-->
+					<li MayRequire="aoba.fortress.industrial">FT_TableConcreteMixer</li><!-- 防御工事 - 工业 混凝土加工机 -->
+				</sourceWorktables>
+			</li>
 		</modExtensions>
 	</ThingDef>
 
@@ -825,12 +912,17 @@
 				<sourceWorktables>
 					<!--<li MayRequire="example.author.mod">ExampleMod_WorkbenchDefName</li>-->
 					<!--<li MayRequire="Aoba.DeadManSwitch.Core">DMS_TableAmmoPrinter</li>-->
+					<li >FueledSmithy</li><!-- 核心 锻造台（燃料） -->
+					<li >ElectricSmithy</li><!-- 核心 锻造台（电力） -->
+					<li >TableMachining</li><!-- 核心 机械加工台 -->
+					<li >FabricationBench</li><!-- 核心 精密装配台 -->
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_TableMachinePrinter</li><!-- 失能机关 机械冲压机 -->
 					<li MayRequire="BreadMo.Cinders">Cinder_AncientWorkstation</li><!-- 余烬花园的灰姑娘 远古工作站 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_ElectricSmithy</li><!-- 鼠族本体 鼠族锻造台 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_UniversalBench</li><!-- 米莉拉本体 米莉拉通用工作台 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_DroneBench</li><!-- 米莉拉本体 米莉拉无人机打印架 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_SunBlastFurnace</li><!-- 米莉拉本体 太阳熔炉 -->
+					<li MayRequire="rimthunder.core">RT_AssemblyBench</li><!-- RimThunder - Core 重型组装平台 -->
 				</sourceWorktables>
 			</li>
 		</modExtensions>
@@ -867,7 +959,6 @@
 		</statBases>
 		<size>(3,2)</size>
 		<canOverlapZones>false</canOverlapZones>
-		<minifiedDef>MinifiedThing</minifiedDef>
 		<passability>PassThroughOnly</passability>
 		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
 		<recipes>
@@ -1148,6 +1239,12 @@
 		<modExtensions>
 			<li Class="FS_SSR.DefExt_NoRecipeSort" />
 			<li Class="FS_SSR.Power.Ext_CountAsConnectToPower" />
+			<!--排他性兼容其他模组工作台配方-->
+			<li Class="FS_SSR.Ext_AutoWorkbenchRecipes">
+				<sourceWorktables>
+					<li>TableButcher</li><!-- 核心 屠宰台 -->
+				</sourceWorktables>
+			</li>
 		</modExtensions>
 	</ThingDef>
 
@@ -1341,6 +1438,8 @@
 			<!--排他性兼容其他模组工作台配方-->
 			<li Class="FS_SSR.Ext_AutoWorkbenchRecipes">
 				<sourceWorktables>
+					<li>HandTailoringBench</li><!-- 核心 裁缝台（手工） -->
+					<li>ElectricTailoringBench</li><!-- 核心 裁缝台（电力） -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_ElectricTailoringBench</li><!-- 鼠族本体 鼠族裁缝台 -->
 					<li MayRequire="Ancot.MiliraRace">Milira_TailoringBench</li><!-- 米莉拉本体 米莉拉缝纫台 -->
 				</sourceWorktables>
@@ -1510,6 +1609,13 @@
 		<modExtensions>
 			<li Class="FS_SSR.DefExt_NoRecipeSort" />
 			<li Class="FS_SSR.Power.Ext_CountAsConnectToPower" />
+			<!--排他性兼容其他模组工作台配方-->
+			<li Class="FS_SSR.Ext_AutoWorkbenchRecipes">
+				<sourceWorktables>
+					<li>FueledStove</li><!-- 核心 炉灶（燃料） -->
+					<li>ElectricStove</li><!-- 核心 炉灶（电力） -->
+				</sourceWorktables>
+			</li>
 		</modExtensions>
 	</ThingDef>
 
@@ -1745,6 +1851,11 @@
 				<compClass>FS_SSR.TC_SolarFlareLocalShield</compClass>
 			</li>
 			<li Class="FS_SSR.TCP_AutoBenchAddon">
+				<maxQualityByLevel>
+					<li>Excellent</li>
+					<li>Masterwork</li>
+					<li>Legendary</li>
+				</maxQualityByLevel>
 				<productionFactorsUpgraded>
 					<li>5</li>
 					<li>10</li>
@@ -1837,6 +1948,7 @@
 				<sourceWorktables>
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_ReactionChamber</li><!-- 失能机关 高压反应釜 -->
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_TableArtifuscle</li><!-- 失能机关 生物培养装置 -->
+					<li MayRequire="aoba.fortress.industrial">FT_TableChemistry</li><!-- 防御工事 - 工业 化学制造桌 -->
 				</sourceWorktables>
 			</li>
 		</modExtensions>
@@ -1858,14 +1970,18 @@
 		<altitudeLayer>Building</altitudeLayer>
 		<blockWind>true</blockWind>
 		<castEdgeShadows>false</castEdgeShadows>
-		<rotatable>false</rotatable>
 		<canOverlapZones>false</canOverlapZones>
 		<hasInteractionCell>false</hasInteractionCell>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsProduction</li>
+		</thingCategories>
 		<statBases>
 			<MaxHitPoints>3000</MaxHitPoints>
 			<WorkToBuild>18000</WorkToBuild>
 			<Flammability>0</Flammability>
 			<Beauty>1</Beauty>
+			<Mass>200</Mass>
 		</statBases>
 		<building>
 			<destroySound>BuildingDestroyed_Metal_Medium</destroySound>
@@ -1894,6 +2010,7 @@
 				<interval>1000</interval>
 				<drawExtraOverlay>true</drawExtraOverlay>
 			</li>
+			<li Class="FS_SSR.Storage.TCP_MarsDocking" />
 		</comps>
 		<researchPrerequisites>
 			<li>SSR_Research_AdvancedArtificialIntelligence</li>
@@ -2214,6 +2331,7 @@
 		<uiOrder>2110</uiOrder>
 		<placeWorkers>
 			<li>PlaceWorker_OnSteamGeyser</li>
+			<li>FS_SSR.PW_VerticalDrillingRig</li>
 		</placeWorkers>
 		<building>
 			<ai_chillDestination>false</ai_chillDestination>
@@ -2738,7 +2856,8 @@
 		</building>
 		<hasInteractionCell>false</hasInteractionCell>
 		<placeWorkers>
-			<li>FS_SSR.Generic.PW_WorldUnique</li>
+			<li>FS_SSR.Generic.PW_MapUnique</li>
+			<li>FS_SSR.Generic.PW_NotInPocketMap</li>
 			<li>PlaceWorker_InvalidOverSubstructure</li>
 		</placeWorkers>
 		<researchPrerequisites>
@@ -2750,7 +2869,6 @@
 				<shortCircuitInRain>false</shortCircuitInRain>
 				<basePowerConsumption>5000</basePowerConsumption>
 			</li>
-			<li Class="FS_SSR.Generic.TCP_UniqueMarker" />
 			<!--li Class="FS_SSR.Generic.TCP_Limited">
 				<unique>true</unique>
 			</li-->
