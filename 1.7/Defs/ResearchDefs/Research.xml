@@ -291,6 +291,8 @@
 					<li MayRequire="melondove.wolfeinrace">Wolfein_Industrial_production</li><!-- 沃芬本体 沃芬族工业生产技术 -->
 					<li MayRequire="runnelatki.rabbieracemod">Lunarmachining</li><!-- 月兔族本体 月球加工技术 -->
 					<li MayRequire="roo.antyracemod">AntyMachining</li><!-- 蚁族本体 蚁族加工技术 -->
+					<li MayRequire="epona.eponadynasticrise">Epona_Research_Smith</li><!-- 艾波娜本体 艾波娜锻造 -->
+					<li MayRequire="epona.eponadynasticrise">Epona_Research_FullPlate</li><!-- 艾波娜本体 艾波娜板甲 -->
 					<li MayRequire="zuoyao.ravenrace">RavenResearch_BasicIndustry</li><!-- 渡鸦本体 渡鸦基础工业 -->
 				</unlockResearchs>
 			</li>
