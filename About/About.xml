@@ -43,10 +43,24 @@
 		<li>Mehni.PickUpAndHaul</li>
 		<li>zsbk.patch16.whileyoureup</li>
 		<li>aoba.deadmanswitch.core</li>
-		<li>ancot.milirarace</li>
-		<li>solaris.ratkinracemod</li>
 		<li>aoba.fortress.industrial</li>
 		<li>rimthunder.core</li>
+		<li>solaris.ratkinracemod</li>
+		<li>breadmo.cinders</li>
+		<li>ny.smeltedloong</li>
+		<li>ancot.kiirorace</li>
+		<li>ancot.milirarace</li>
+		<li>roo.antyracemod</li>
+		<li>asel.monolynrace</li>
+		<li>har.mugirlrace</li>
+		<li>keeptpa.nivarianrace</li>
+		<li>runnelatki.rabbieracemod</li>
+		<li>secretarynexus.secretarynexusracemod</li>
+		<li>yukishiro.venariumrace</li>
+		<li>gguake.race.vivi</li>
+		<li>melondove.wolfeinrace</li>
+		<li>rooandgloomy.yuranracemod</li>
+		<li>zuoyao.ravenrace</li>
 	</loadAfter>
 	<incompatibleWith>
 		<li>ratys.rtsolarflareshield</li>
