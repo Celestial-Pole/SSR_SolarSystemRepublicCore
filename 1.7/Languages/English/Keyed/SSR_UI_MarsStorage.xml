@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSR_MarsStorage_Title>Storage</SSR_MarsStorage_Title>
+  <SSR_MarsStorage_All>All</SSR_MarsStorage_All>
+  <SSR_MarsStorage_Search>Search items</SSR_MarsStorage_Search>
+  <SSR_MarsStorage_Empty>No matching items</SSR_MarsStorage_Empty>
+  <SSR_MarsStorage_NoSelection>No item selected</SSR_MarsStorage_NoSelection>
+  <SSR_MarsStorage_SelectedStacks>{0} stack(s) selected</SSR_MarsStorage_SelectedStacks>
+  <SSR_MarsStorage_RetrieveSelected>Retrieve Selected</SSR_MarsStorage_RetrieveSelected>
+  <SSR_MarsStorage_Minimum>Min</SSR_MarsStorage_Minimum>
+  <SSR_MarsStorage_Maximum>Max</SSR_MarsStorage_Maximum>
+  <SSR_MarsStorage_Retrieve>Retrieve</SSR_MarsStorage_Retrieve>
+  <SSR_MarsStorage_Capacity>{0} / {1}</SSR_MarsStorage_Capacity>
+  <SSR_MarsStorage_RetrieveFailed>Retrieval failed: make sure the storage terminal is still on the map and the selected items are in stock.</SSR_MarsStorage_RetrieveFailed>
+</LanguageData>
