@@ -89,7 +89,9 @@
 	<SSR_WorkFinished>{0} completed work: {1} </SSR_WorkFinished>
 
 	<!-- Mars Storage -->
-	<SSR_RemainingCapacity>Remaining storage capacity: {0} / {1}</SSR_RemainingCapacity>
+	<SSR_RemainingCapacity>Used storage capacity: {0} / {1}</SSR_RemainingCapacity>
+	<SSR_MarsStorage_CannotWithdraw>Items cannot be withdrawn from this terminal right now.</SSR_MarsStorage_CannotWithdraw>
+	<SSR_MarsStorage_EjectFailed>Some items could not be ejected and remain in storage.</SSR_MarsStorage_EjectFailed>
 
 	<!-- Alternative Research Requirements -->
 	<SSR_MustSatisfyAll>Must satisfy all of the following</SSR_MustSatisfyAll>

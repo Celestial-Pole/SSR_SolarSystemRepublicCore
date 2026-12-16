@@ -91,7 +91,9 @@
 	<SSR_WorkFinished>{0} 已完成工作: {1} </SSR_WorkFinished>
 
 	<!-- 火星仓库 -->
-	<SSR_RemainingCapacity>剩余储存容量: {0} / {1}</SSR_RemainingCapacity>
+	<SSR_RemainingCapacity>已用储存容量：{0} / {1}</SSR_RemainingCapacity>
+	<SSR_MarsStorage_CannotWithdraw>此终端当前无法提取物品。</SSR_MarsStorage_CannotWithdraw>
+	<SSR_MarsStorage_EjectFailed>部分物品未能弹出，仍保留在仓储中。</SSR_MarsStorage_EjectFailed>
 
 	<!-- 科研替代需求 -->
 	<SSR_MustSatisfyAll>必须满足以下所有</SSR_MustSatisfyAll>
