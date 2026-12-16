@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<SSR_Laundry_ToggleBiocodeDesc>Toggle biocoding crack function</SSR_Laundry_ToggleBiocodeDesc>
+	<SSR_Laundry_ToggleRepairDesc>Toggle equipment repair function</SSR_Laundry_ToggleRepairDesc>
+	<SSR_Laundry_ToggleBiocode>Biocode Cracking</SSR_Laundry_ToggleBiocode>
+	<SSR_Laundry_ToggleRepair>Equipment Repair</SSR_Laundry_ToggleRepair>
+	<SSR_Laundry_ToggleBladeLink>Persona Trait Editing</SSR_Laundry_ToggleBladeLink>
+	<SSR_Laundry_ToggleBladeLinkDesc>Toggle persona weapon trait editing</SSR_Laundry_ToggleBladeLinkDesc>
+	<SSR_SelectBladeLink>Persona trait {0}: {1}</SSR_SelectBladeLink>
+	<SSR_Laundry_NoTargetItem>No eligible items to process</SSR_Laundry_NoTargetItem>
+	<SSR_Laundry_Repairing>Repairing equipment</SSR_Laundry_Repairing>
+	<SSR_Laundry_RepairIdle>Repair standby</SSR_Laundry_RepairIdle>
+	<SSR_RoofExtinguisher_IncompatibleBuilding>Cannot be placed on the same cell as a ceiling-mounted fire extinguisher</SSR_RoofExtinguisher_IncompatibleBuilding>
+	<SSR_RoofExtinguisher_MustBeUnderRoof>Fire extinguisher must be placed under a roof</SSR_RoofExtinguisher_MustBeUnderRoof>
+	<SSR_RoofExtinguisher_MustBeWalkable>Fire extinguisher must be built on a walkable cell</SSR_RoofExtinguisher_MustBeWalkable>
+	<SSR_RoofExtinguisher_RequiresExtinguisher>Must be placed on the same cell as a ceiling-mounted fire extinguisher</SSR_RoofExtinguisher_RequiresExtinguisher>
+	<SSR_HydroGenerator_MustBeOnWater>Hydroelectric generator must be placed entirely on water.</SSR_HydroGenerator_MustBeOnWater>
+	<SSR_Message_SpaceElevDestry>Notice: Space elevator destroyed</SSR_Message_SpaceElevDestry>
+	<SSR_Destroyed>Destroyed</SSR_Destroyed>
+	<SSR_SelectPlant>Select Facility</SSR_SelectPlant>
+	<SSR_Unselected>Unselected</SSR_Unselected>
+	<SSR_SelectPlantDesc>Select a facility</SSR_SelectPlantDesc>
+	<SSR_SwitchLayerDesc>Switch level</SSR_SwitchLayerDesc>
+	<SSR_SwitchRepeatModeDesc>Switch repeat mode</SSR_SwitchRepeatModeDesc>
+	<SSR_CrtRepeatMode>Current repeat mode</SSR_CrtRepeatMode>
+	<SSR_CurrentPlant>Current facility</SSR_CurrentPlant>
+	<SSR_CurrentLv>Current level</SSR_CurrentLv>
+	<SSR_WorkAmtGenericArg>Work: {0} / {1}</SSR_WorkAmtGenericArg>
+
+	<SSR_EjectBill>Interrupt Current Recipe</SSR_EjectBill>
+	<SSR_AutoWorkbench_ToggleStorage>Toggle Storage Link</SSR_AutoWorkbench_ToggleStorage>
+	<SSR_AutoWorkbench_ToggleStorageDesc>Automatically send products to the storage system when available on this map</SSR_AutoWorkbench_ToggleStorageDesc>
+	<SSR_AutoWorkbench_WaitingForBill>Waiting for a valid recipe...</SSR_AutoWorkbench_WaitingForBill>
+	<SSR_AutoWorkbench_WaitingForIngredient>Waiting for ingredient: {0} x {1}</SSR_AutoWorkbench_WaitingForIngredient>
+
+	<SSR_TargetQuality>Target quality:</SSR_TargetQuality>
+	<SSR_SwitchTo>Switch to:</SSR_SwitchTo>
+	<SSR_NoRecipe>No recipe:</SSR_NoRecipe>
+	<SSR_ConnectedTo>Connected to:</SSR_ConnectedTo>
+	<SSR_Disconnect></SSR_Disconnect>
+	<SSR_ConnectTo>Connect to:</SSR_ConnectTo>
+	<SSR_ChangeAliasDesc>Change alias</SSR_ChangeAliasDesc>
+	<SSR_ChangeAlias>Change Alias</SSR_ChangeAlias>
+	<SSR_ActivateNode>Activate Node</SSR_ActivateNode>
+	<SSR_DisableNode>Disable Node</SSR_DisableNode>
+	<SSR_SecondaryContainer>Secondary Container</SSR_SecondaryContainer>
+	<SSR_EjectSecondaryContents>Eject Secondary Contents</SSR_EjectSecondaryContents>
+	<SSR_UpBuilding>Upgrade Building</SSR_UpBuilding>
+	<SSR_UpBuildingDesc>Upgrade this building</SSR_UpBuildingDesc>
+	<SSR_CancelUpBuilding>Cancel Upgrade</SSR_CancelUpBuilding>
+	<SSR_CancelUpBuildingDesc>Cancel the ongoing upgrade</SSR_CancelUpBuildingDesc>
+	<SSR_DebugUpgradeBuilding>Upgrade Building</SSR_DebugUpgradeBuilding>
+	<SSR_UniqueBuildingWorkerUsedOnNonBuilding>Unique building place worker used on a non-building</SSR_UniqueBuildingWorkerUsedOnNonBuilding>
+	<SSR_DupWorldBuilding>Duplicate world-unique building</SSR_DupWorldBuilding>
+	<SSR_DupMapBuilding>Duplicate building on this map</SSR_DupMapBuilding>
+	<SSR_CantPlaceInPocketMap>Cannot be built in pocket maps</SSR_CantPlaceInPocketMap>
+	<SSR_ShowFireSprinklerLayer>Show Fire Sprinkler Layer</SSR_ShowFireSprinklerLayer>
+	<AK_Option_selectFont>Select Font</AK_Option_selectFont>
+	<SSR_Info_CGL>Network tier: {0}\nCluster computers in network: {1}\nGlobal research bonus: {2}</SSR_Info_CGL>
+	<SSR_Info_GlobalReseachSpd>Global research bonus: {0}</SSR_Info_GlobalReseachSpd>
+	<SSR_CantPlaceCategory>Cannot build a category directly; choose a specific building first</SSR_CantPlaceCategory>
+	<SSR_Lv>Level: {0}</SSR_Lv>
+	<SSR_SelectBuildingLevel>Select level: {0}</SSR_SelectBuildingLevel>
+	<SSR_ExtraMaterialByLevel>Additional materials required for this level</SSR_ExtraMaterialByLevel>
+
+	<!-- Storyteller -->
+	<SSR_Notify_DailyReseachBonus>Received a reward from Athena for advancing {0} research points.</SSR_Notify_DailyReseachBonus>
+
+	<!-- ICMR -->
+	<SSR_ICMR>Request #{0} materials:</SSR_ICMR>
+
+	<!-- Auto Deep Drill -->
+	<DrillProgress>Drilling progress: {2}%</DrillProgress>
+
+	<!-- Standardized Vertical Mine -->
+	<SSR_Occupied>In use...</SSR_Occupied>
+	<SSR_PalMine_CentreUpgrade>Vertical Mine - Core Upgrade: {0}</SSR_PalMine_CentreUpgrade>
+	<SSR_PalMine_Layer>Vertical Mine - Layer Work: {0}</SSR_PalMine_Layer>
+	<SSR_PalMine_Palmine>Vertical Mine - Worker: Layer {0} Tunnel {1}</SSR_PalMine_Palmine>
+	<SSR_PalMine_TunnelDug>Vertical Mine - Tunnel Excavation: Layer {0} Tunnel {1}</SSR_PalMine_TunnelDug>
+	<SSR_PalMine_MaxTunnelCount>Max mine tunnels:</SSR_PalMine_MaxTunnelCount>
+	<SSR_PalMine_MarsStorageFull>[SSR] The mine tried to deposit output into storage, but storage is full. Please expand storage capacity.</SSR_PalMine_MarsStorageFull>
+	<SSR_PalMine_WithdrawalBlocked>[SSR] Mine output withdrawal aborted because the surrounding area is blocked.</SSR_PalMine_WithdrawalBlocked>
+	<SSR_PalMine_UpProgress>Layer automation upgrade progress</SSR_PalMine_UpProgress>
+	<SSR_PalMine_NextLayerProgess>Next layer ({0}) excavation progress</SSR_PalMine_NextLayerProgess>
+	<SSR_PalMine_UpLayerProgess>Layer ({0}) automation upgrade progress</SSR_PalMine_UpLayerProgess>
+	<SSR_PalMine_NextTunnelProgess>Tunnel {0}-{1} excavation progress</SSR_PalMine_NextTunnelProgess>
+	<SSR_WorkFinished>{0} completed work: {1} </SSR_WorkFinished>
+
+	<!-- Mars Storage -->
+	<SSR_RemainingCapacity>Used storage capacity: {0} / {1}</SSR_RemainingCapacity>
+	<SSR_MarsStorage_CannotWithdraw>Items cannot be withdrawn from this terminal right now.</SSR_MarsStorage_CannotWithdraw>
+	<SSR_MarsStorage_EjectFailed>Some items could not be ejected and remain in storage.</SSR_MarsStorage_EjectFailed>
+
+	<!-- Alternative Research Requirements -->
+	<SSR_MustSatisfyAll>Must satisfy all of the following</SSR_MustSatisfyAll>
+	<SSR_MustHavMapCntAny>Must have at least one on the map</SSR_MustHavMapCntAny>
+	<SSR_MustHavLinkedAny>Must have at least one linked to a research bench</SSR_MustHavLinkedAny>
+	<SSR_LinkedResearchUnlocks>Linked Research Unlocks</SSR_LinkedResearchUnlocks>
+
+	<!-- Data Processing Hub -->
+	<SSR_DataCenterOverseerName>Data Processing Hub</SSR_DataCenterOverseerName>
+	<SSR_AutoPushNextResearchProj>Auto Research</SSR_AutoPushNextResearchProj>
+	<SSR_AutoPushNextResearchProjDesc>Toggle automatic research progression</SSR_AutoPushNextResearchProjDesc>
+	<SSR_RemoveMechDesc>Remove mechanoid</SSR_RemoveMechDesc>
+	<SSR_SelectMechAllDesc>Select all mechanoids</SSR_SelectMechAllDesc>
+	<SSR_SelectMechDesc>Select mechanoid</SSR_SelectMechDesc>
+	<SSR_RemoveMech>Remove Mechanoid</SSR_RemoveMech>
+	<SSR_RemoveMechAll>Remove All Mechanoids</SSR_RemoveMechAll>
+	<SSR_SelectMechAll>Select All Mechanoids</SSR_SelectMechAll>
+	<SSR_SelectMech>Select Mechanoid</SSR_SelectMech>
+	<SSR_CommandSelectMech>Select mechanoid: {0}</SSR_CommandSelectMech>
+
+	<!-- Wireless Power Broadcaster -->
+	<SSR_GlobalWirelessPowerTower_Active>Global wireless power broadcaster active</SSR_GlobalWirelessPowerTower_Active>
+	<SSR_GlobalWirelessPowerTower_Inactive>Global wireless power broadcaster inactive</SSR_GlobalWirelessPowerTower_Inactive>
+	<SSR_WirelessPowerTower_Active>Wireless power broadcaster active</SSR_WirelessPowerTower_Active>
+	<SSR_WirelessPowerTower_Inactive>Wireless power broadcaster inactive</SSR_WirelessPowerTower_Inactive>
+	<SSR_WirelessPowerTower_ActualConsumption>Actual power consumption: {0}</SSR_WirelessPowerTower_ActualConsumption>
+	<SSR_WirelessPowerTower_MentalDefenseActive>Mental defense active</SSR_WirelessPowerTower_MentalDefenseActive>
+
+	<!-- Washing Machine -->
+	<SSR_Laundry_Toggle>Washing Machine</SSR_Laundry_Toggle>
+	<SSR_Laundry_ToggleDesc>Toggle washing machine</SSR_Laundry_ToggleDesc>
+	<SSR_Laundry_ToggleDeathStain>Taint Removal</SSR_Laundry_ToggleDeathStain>
+	<SSR_Laundry_ToggleDeathStainDesc>Toggle taint removal</SSR_Laundry_ToggleDeathStainDesc>
+	<SSR_Laundry_Cleaning>Cleaning</SSR_Laundry_Cleaning>
+	<SSR_Laundry_Idle>Standby</SSR_Laundry_Idle>
+	<SSR_LaundryWork>Work progress {0} / {1}</SSR_LaundryWork>
+
+	<!-- Teleport Pad -->
+	<SSR_TelePadThrow>Global Teleport</SSR_TelePadThrow>
+	<SSR_TelePadThrowDesc>Teleport targets anywhere on the world map</SSR_TelePadThrowDesc>
+	<SSR_TelePadThrowLocal>Local Teleport</SSR_TelePadThrowLocal>
+	<SSR_TelePadThrowLocalDesc>Teleport targets within the current map</SSR_TelePadThrowLocalDesc>
+	<SSR_TelePadRetrieve>Global Retrieve</SSR_TelePadRetrieve>
+	<SSR_TelePadRetrieveDesc>Retrieve targets from anywhere on the world map</SSR_TelePadRetrieveDesc>
+	<SSR_TelePadRetrieveLocal>Local Retrieve</SSR_TelePadRetrieveLocal>
+	<SSR_TelePadRetrieveLocalDesc>Retrieve targets within the current map</SSR_TelePadRetrieveLocalDesc>
+	<SSR_TelePad_NoPawn>Teleporting to an ungenerated world tile requires at least one pawn in range to form a caravan.</SSR_TelePad_NoPawn>
+	<SSR_TelePad_NoTarget>No pawns or haulable items in teleport range.</SSR_TelePad_NoTarget>
+	<SSR_TelePad_DestinationNoStandable>Target cell is not standable.</SSR_TelePad_DestinationNoStandable>
+	<SSR_TelePad_NoCaravan>No caravan at the target tile to retrieve.</SSR_TelePad_NoCaravan>
+	<SSR_TelePad_RetrieveNoSpace>Not enough space near the teleport pad; untransferred items from {0} target(s) remained behind.</SSR_TelePad_RetrieveNoSpace>
+
+	<SSR_NextHarvest>Time until next harvest: {0}</SSR_NextHarvest>
+
+	<SSR_NanoDup>Nano Composite Self-Replication</SSR_NanoDup>
+	<SSR_NanoDupDesc>Select an object to consume and convert into an equal mass of nanomaterial</SSR_NanoDupDesc>
+	<SSR_NanoExceedLimit>Replication mass limit reached</SSR_NanoExceedLimit>
+	<SSR_TargetReject>Cannot target {0}</SSR_TargetReject>
+
+	<SSR_WorkEfficiency>Work efficiency</SSR_WorkEfficiency>
+	<SSR_ToggleCommandSwitch>Toggle {0}</SSR_ToggleCommandSwitch>
+
+	<SSR_SwitchHadronCollision>Start / Stop Hadron Collision</SSR_SwitchHadronCollision>
+	<SSR_SwitchHadronCollisionDesc>Start or stop hadron collision</SSR_SwitchHadronCollisionDesc>
+
+	<!-- Air Conditioner -->
+	<SSR_AirConditionerIndoor_MustBeIndoors>Indoor AC unit must be placed indoors.</SSR_AirConditionerIndoor_MustBeIndoors>
+	<SSR_AirConditionerOutdoor_MustBeOutdoors>Outdoor AC unit must be placed outdoors.</SSR_AirConditionerOutdoor_MustBeOutdoors>
+	<SSR_AirConditionerIndoor_Connect>Outdoor unit linked: {0}</SSR_AirConditionerIndoor_Connect>
+
+</LanguageData>

@@ -49,7 +49,7 @@
   <ShaderDef>
     <defName>SSR_CombatOutline</defName>
     <shaderProgram>
-      <vertexShaderFileName>SSRCombatRect.vert.glsl</vertexShaderFileName>
+      <vertexShaderFileName>SSRCombatOutline.vert.glsl</vertexShaderFileName>
       <fragmentShaderFileName>SSRCombatOutline.frag.glsl</fragmentShaderFileName>
       <cullMode>None</cullMode>
       <depthTest>true</depthTest>

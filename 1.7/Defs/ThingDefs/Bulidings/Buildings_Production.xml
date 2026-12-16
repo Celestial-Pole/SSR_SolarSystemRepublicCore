@@ -920,6 +920,7 @@
 					<li MayRequire="rimthunder.core">RT_AssemblyBench</li><!-- RimThunder - Core 重型组装平台 -->
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_TableMachinePrinter</li><!-- 失能机关 机械冲压机 -->
 					<li MayRequire="BreadMo.Cinders">Cinder_AncientWorkstation</li><!-- 余烬花园的灰姑娘 远古工作站 -->
+					<li MayRequire="ny.smeltedloong">NY_TableCrafting</li><!-- 中式龙娘——冶龍 冶龍铸台 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_ElectricSmithy</li><!-- 鼠族本体 鼠族锻造台 -->
 					<li MayRequire="ancot.kiirorace">Kiiro_FueledSmithy</li><!-- 绮罗本体 绮罗柴燃锻造台 -->
 					<li MayRequire="ancot.kiirorace">Kiiro_ElectricSmithy</li><!-- 绮罗本体 绮罗电力锻造台 -->
@@ -937,6 +938,11 @@
 					<li MayRequire="runnelatki.rabbieracemod">RB_MoonTableMachining</li><!-- 月兔族本体 月球加工台 -->
 					<li MayRequire="secretarynexus.secretarynexusracemod">SEC_Building_Alfau_Fabricator</li><!-- 书姬网络 苜蓿标准制造机 -->
 					<li MayRequire="roo.antyracemod">AntyCopyTableMachining</li><!-- 蚁族本体 蚁族高级生产台 -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingForge</li><!-- 艾波娜本体 艾波娜锻造台（燃料） -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingBombForge</li><!-- 艾波娜本体 艾波娜锻造台（爆弹） -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingBombElectric</li><!-- 艾波娜本体 艾波娜锻造台（电力） -->
+					<li MayRequire="epona.eponadynasticrise">EponaAdvWorkbench</li><!-- 艾波娜本体 艾波娜高级工作台（电力） -->
+					<li MayRequire="epona.eponadynasticrise">EponaAutoForge</li><!-- 艾波娜本体 艾波娜重型自动锻造炉 -->
 					<li MayRequire="zuoyao.ravenrace">Raven_Building_DuskWorkbench</li><!-- 渡鸦本体 薄暮制作台 -->
 				</sourceWorktables>
 			</li>
@@ -1458,6 +1464,7 @@
 				<sourceWorktables>
 					<li>HandTailoringBench</li><!-- 核心 裁缝台（手工） -->
 					<li>ElectricTailoringBench</li><!-- 核心 裁缝台（电力） -->
+					<li MayRequire="ny.smeltedloong">NY_TableWeaving</li><!-- 中式龙娘——冶龍 冶龍纺车 -->
 					<li MayRequire="Solaris.RatkinRaceMod">RK_ElectricTailoringBench</li><!-- 鼠族本体 鼠族裁缝台 -->
 					<li MayRequire="oark.ratkinfaction.oberoniaaurea">OA_RK_Tailor</li><!-- 金鸢尾兰鼠族 金鸢尾兰缝纫台 -->
 					<li MayRequire="ancot.kiirorace">Kiiro_HandleTailoringBench</li><!-- 绮罗本体 绮罗手摇裁缝台 -->
@@ -1470,6 +1477,9 @@
 					<li MayRequire="melondove.wolfeinrace">Wolfein_Electric_TailoringBench</li><!-- 沃芬本体 沃芬族电力缝纫台 -->
 					<li MayRequire="runnelatki.rabbieracemod">RB_MoonTailoringBench</li><!-- 月兔族本体 月球裁缝台 -->
 					<li MayRequire="roo.antyracemod">AntyCopyTailoringBench</li><!-- 蚁族本体 蚁族专用服装定制台 -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingLoom</li><!-- 艾波娜本体 艾波娜织布机 -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingTailor</li><!-- 艾波娜本体 艾波娜缝纫机-5500 -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingTailorD</li><!-- 艾波娜本体 艾波娜缝纫机-6000（电力） -->
 					<li MayRequire="zuoyao.ravenrace">Raven_Building_SewingBench</li><!-- 渡鸦本体 渡鸦缝纫台 -->
 				</sourceWorktables>
 			</li>
@@ -1643,8 +1653,12 @@
 				<sourceWorktables>
 					<li>FueledStove</li><!-- 核心 炉灶（燃料） -->
 					<li>ElectricStove</li><!-- 核心 炉灶（电力） -->
+					<li MayRequire="ny.smeltedloong">NY_TableFurnace</li><!-- 中式龙娘——冶龍 冶龍柴火灶 -->
 					<li MayRequire="yukishiro.venariumrace">Venarium_ElectricStove</li><!-- 维纳利昂本体 维纳电子炉灶 -->
 					<li MayRequire="secretarynexus.secretarynexusracemod">SEC_Building_Alfau_Food_Synthesizer</li><!-- 书姬网络 苜蓿食物合成机 -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingKitchen</li><!-- 艾波娜本体 艾波娜炉灶 -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingKitchenE</li><!-- 艾波娜本体 艾波娜炉灶（爆弹） -->
+					<li MayRequire="epona.eponadynasticrise">EponaBuildingKitchenF</li><!-- 艾波娜本体 艾波娜炉灶（电力） -->
 					<li MayRequire="zuoyao.ravenrace">Raven_Building_Bakery</li><!-- 渡鸦本体 渡鸦烘焙台 -->
 					<li MayRequire="zuoyao.ravenrace">Raven_Building_CoffeeMachine</li><!-- 渡鸦本体 渡鸦咖啡机 -->
 				</sourceWorktables>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+    <SSR_Production_Title>Production Overview</SSR_Production_Title>
+    <SSR_Production_AllSources>All sources</SSR_Production_AllSources>
+    <SSR_Production_Idle>Idle</SSR_Production_Idle>
+    <SSR_Production_Search>Search...</SSR_Production_Search>
+    <SSR_Production_LastDay>Stock &amp; Last Day Output</SSR_Production_LastDay>
+    <SSR_Production_OpenMine>Open mine</SSR_Production_OpenMine>
+    <SSR_Production_ResourceStock>Stock: {0}</SSR_Production_ResourceStock>
+    <SSR_Production_ResourceFlowNet>Net change (last day): {0}</SSR_Production_ResourceFlowNet>
+    <SSR_Production_ResourceProduced>Produced: {0}</SSR_Production_ResourceProduced>
+    <SSR_Production_ResourceConsumed>Consumed: {0}</SSR_Production_ResourceConsumed>
+    <SSR_Production_ResourceFlow>{0}: {1}</SSR_Production_ResourceFlow>
+    <SSR_Production_UnrecordedSource>Unrecorded source</SSR_Production_UnrecordedSource>
+
+    <!-- Recipes & properties -->
+    <SSR_Production_MoreIngredients>{0} ingredients total</SSR_Production_MoreIngredients>
+
+    <!-- Bill repeat modes -->
+    <SSR_Production_FixedCount>Do X times</SSR_Production_FixedCount>
+    <SSR_Production_TargetCount>Do until you have X</SSR_Production_TargetCount>
+    <SSR_Production_Forever>Do forever</SSR_Production_Forever>
+    <SSR_Production_Suspended>Work\nPaused</SSR_Production_Suspended>
+
+    <!-- Bill config & worker assignment -->
+    <SSR_Production_SkillRange>Worker skill range</SSR_Production_SkillRange>
+    <SSR_Production_Automatic>Automatic production, no worker required</SSR_Production_Automatic>
+    <SSR_Production_MarsDestination>Send to storage system</SSR_Production_MarsDestination>
+    <SSR_Production_MarsBuildingScope>Direct transfer to storage system enabled.</SSR_Production_MarsBuildingScope>
+    <SSR_Production_IngredientFilter>Ingredient filter</SSR_Production_IngredientFilter>
+
+    <!-- Empty states -->
+    <SSR_Production_EmptyFacilities>No matching production facilities</SSR_Production_EmptyFacilities>
+    <SSR_Production_EmptySources>No production facility sources</SSR_Production_EmptySources>
+    <SSR_Production_EmptyResources>No resource stock or output records</SSR_Production_EmptyResources>
+    <SSR_Production_EmptyRecipes>No matching recipes</SSR_Production_EmptyRecipes>
+    <SSR_Production_EmptyBills>No production bills</SSR_Production_EmptyBills>
+    <SSR_Production_EmptyWorkers>No eligible workers</SSR_Production_EmptyWorkers>
+    <SSR_Production_EmptyPresets>No presets</SSR_Production_EmptyPresets>
+
+    <!-- Bill feedback -->
+    <SSR_Production_BillLimit>Workbench bill list is full (max {0}).</SSR_Production_BillLimit>
+    <SSR_Production_Copied>Copied {0} bill(s).</SSR_Production_Copied>
+    <SSR_Production_Applied>Added {0} bill(s), skipped {1} (unavailable, duplicate, or bill list full).</SSR_Production_Applied>
+
+    <!-- Presets -->
+    <SSR_Production_Presets>Bill Presets</SSR_Production_Presets>
+    <SSR_Production_PresetName>Preset Name</SSR_Production_PresetName>
+    <SSR_Production_SavePreset>Save Preset</SSR_Production_SavePreset>
+    <SSR_Production_ApplyPreset>Apply Preset</SSR_Production_ApplyPreset>
+    <SSR_Production_DeletePreset>Delete Preset</SSR_Production_DeletePreset>
+    <SSR_Production_PresetScope>Saves recipes and bill settings; same-name presets will be overwritten. Applying appends bills.</SSR_Production_PresetScope>
+    <SSR_Production_InvalidPresetName>Preset name is invalid or contains illegal characters.</SSR_Production_InvalidPresetName>
+    <SSR_Production_InvalidPreset>Preset data is invalid or unsupported. Please check or re-save the preset.</SSR_Production_InvalidPreset>
+    <SSR_Production_PresetSaved>Saved preset: {0}</SSR_Production_PresetSaved>
+    <SSR_Production_PresetDeleted>Deleted preset: {0}</SSR_Production_PresetDeleted>
+    <SSR_Production_PresetError>Failed to read or write preset file.</SSR_Production_PresetError>
+    <SSR_Production_PresetAccessDenied>Access denied to preset file.</SSR_Production_PresetAccessDenied>
+
+    <!-- Guide -->
+    <SSR_Production_HelpTitle>Guide</SSR_Production_HelpTitle>
+    <SSR_Production_HelpText>View all player production facilities globally and filter by multiple mod sources. Mines appear at the top of the list; click to open the mine UI, and closing it returns here. Click a workbench to manage its bills.\n\nClick a recipe to inspect its details, and double-click it or click Add Bill to create a task. Press and hold a bill to drag and reorder; double-click a bill or open details to configure repeat mode, worker, and product destination. Press Esc to go back.\n\nThe resource panel shows cross-map stock of raw materials and resource products, including the storage system and mine internal storage; the value after the plus sign is actual output over the last in-game day. Hover to view production and consumption per facility (consumption excludes refunded materials). Moving items between storages does not count as production.\n\nYou can save a workbench's bill list as a preset and append it to any workbench that supports those recipes. Presets include ingredient filter settings.</SSR_Production_HelpText>
+
+</LanguageData>
