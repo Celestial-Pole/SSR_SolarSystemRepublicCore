@@ -1997,6 +1997,8 @@
 				<sourceWorktables>
 					<li >DrugLab</li><!-- 核心 药物实验台 -->
 					<li >BiofuelRefinery</li><!-- 核心 精炼设备 -->
+					<li MayRequire="ri.rimimmortal.core">RI_Building_ElixirsWorkbench</li><!-- 边缘仙路-羽化登仙 制药工作台 -->
+					<li MayRequire="ri.rimimmortal.core">RI_Building_Cauldrons</li><!-- 边缘仙路-羽化登仙 太乙炼丹炉 -->
 					<li MayRequire="aoba.fortress.industrial">FT_TableChemistry</li><!-- 防御工事 - 工业 化学制造桌 -->
 					<li MayRequire="aoba.fortress.industrial.citadel">FT_HeavyChem</li><!-- 防御工事 工业 - 城塞 裂解炉 -->
 					<li MayRequire="Aoba.DeadManSwitch.Core">DMS_ReactionChamber</li><!-- 失能机关 高压反应釜 -->
