@@ -853,6 +853,9 @@
 			<layers>
 				<li>Overhead</li>
 			</layers>
+			<renderSkipFlags>
+				<li>None</li>
+			</renderSkipFlags>
 		</apparel>
 		<recipeMaker>
 			<researchPrerequisite>SSR_Research_EFClothing</researchPrerequisite>
